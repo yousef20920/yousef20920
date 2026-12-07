@@ -1,3 +1,5 @@
+<img src="assets/trace.svg" width="100%" alt="An animated profiler trace of my week" />
+
 I like finding out where the time goes. Most of what I build sits close to the hardware or close to the infrastructure: profilers, inference pipelines, and the tools around them.
 
 Lately I've been working on:
