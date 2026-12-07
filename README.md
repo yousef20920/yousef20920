@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=90&text=Yousef%20Abdelhadi&fontSize=32&fontColor=ffffff" width="100%" />
-
 I like finding out where the time goes. Most of what I build sits close to the hardware or close to the infrastructure: profilers, inference pipelines, and the tools around them.
 
 Lately I've been working on:
